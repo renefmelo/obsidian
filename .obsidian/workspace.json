@@ -164,14 +164,23 @@
               "icon": "lucide-list",
               "title": "Outline of 2026-01-12"
             }
+          },
+          {
+            "id": "143f545d11de8e36",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 277.5,
-    "collapsed": true
+    "width": 277.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -181,10 +190,11 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ad61e3ccd178b838",
+  "active": "23d69ead9b165a6a",
   "lastOpenFiles": [
     "projeto site livros.md",
     "diario/2026-01-12.md",
